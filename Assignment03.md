@@ -1,7 +1,7 @@
-# James Sharma
-# April 23, 2024
-# Data Management, Maintenance, And Reporting
-# Assignment 3
+## James Sharma
+## April 23, 2024
+## Data Management, Maintenance, And Reporting
+## Assignment 3
 # Introduction
 In my eyes, this module was the most important one. Now, we can inset multiple databases in SQL Server with ease. All we need are .csv files. Likewise, we can upload these databases to another server with the right credentials. Furthermore, we investigated using Jupyter Notebook with our databases, which will be important for data analysis. 
 
