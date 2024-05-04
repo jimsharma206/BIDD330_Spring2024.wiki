@@ -32,10 +32,11 @@ Undoubtedly, Tableau makes picturesque visualizations with incredible detail. I 
 ![Picture4](https://github.com/jimsharma206/BIDD330_Spring2024/assets/118120798/3fbd4b05-53ac-4d99-b041-f774c9d85af0)
 
 ## Transform Within Tableau
-![Picture5](https://github.com/jimsharma206/BIDD330_Spring2024/assets/118120798/dd537ddd-7f22-4eb3-8f96-1dae51a52e45)
-
 When we imported the longitude and latitude to excel, they were strings. However, we can use the Makepoint function to transform them into floats so we can use them for geographic points. 
  
+![Picture5](https://github.com/jimsharma206/BIDD330_Spring2024/assets/118120798/dd537ddd-7f22-4eb3-8f96-1dae51a52e45)
+
+
 
 ## Tableau Is Not Worth It
 Tableau is not worth using because query times are too long, downloading extracts are too long, and having to use multiple layers was frustrating. I probably spent most of the last week waiting for queries to execute or for extracts to download. For me, it removes the fun out of investigating data. 
