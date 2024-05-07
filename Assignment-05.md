@@ -10,7 +10,8 @@ This module examined more advanced applications of Power BI. Specifically, we at
 ## Create Views
 First and foremost, I will be creating views for our tables. I had difficulties changing Assignment 1’s original tables to the views. As such, I just reuploaded the data and started from scratch. The images below demonstrate my process:
  
-![Picture1](https://github.com/jimsharma206/BIDD330_Spring2024/assets/118120798/5b60695f-30ab-4b8a-b256-e673c10af2e1)
+![Picture1](https://github.com/jimsharma206/BIDD330_Spring2024/assets/118120798/604d16f1-a19f-4ba6-b486-59bdddbd3aa7)
+
 
 I was unable to switch the old dim and fact tables to view, so I reuploaded them. 
 
